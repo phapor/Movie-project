@@ -1,0 +1,18 @@
+/* phone */
+@media (max-width: 575.98px) {
+    .offcanvas{
+        width: 75% !important;
+    }
+}
+
+/* tablets... */
+@media (min-width: 575.98px) {
+    .offcanvas{
+        width: 50% !important;
+    }
+}
+
+#footer{
+    height: 400px;
+    background-color: darkslateblue;
+}
